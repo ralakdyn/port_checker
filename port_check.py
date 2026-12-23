@@ -10,6 +10,8 @@ def check_ports(ports_list):
             print(f"Warning: port {port} is Telnet")
         elif port==21:
             print(f"Warning: port {port} is FTP")
+        elif port==80:
+            print(f"Warning: port {port} is HTTP")
         else:
             print(f"Port {port} is OK")
 
